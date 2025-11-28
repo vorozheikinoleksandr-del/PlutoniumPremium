@@ -1,0 +1,10 @@
+/* Дополнительные стили если понадобятся */
+.telegram-link {
+    color: #0088cc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.telegram-link:hover {
+    color: #005580;
+}
